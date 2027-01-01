@@ -1,0 +1,42 @@
+{
+    "name": "butter",
+    "displayName": "Butter by Enfour",
+    "version": "1.0.0",
+    "icon": "./assets/icon-512.png",
+    "description": "Let agents find and read the mail in Butter, the Mac mail app, and write drafts for you to check. Agents never send: you approve each message. Butter is made by Enfour, Inc. — https://frontierstack.app/butter/",
+    "author": {
+        "name": "Enfour, Inc.",
+        "url": "https://frontierstack.app/butter/"
+    },
+    "homepage": "https://frontierstack.app/butter/",
+    "repository": "https://github.com/richardnorthcott/butter-agent-kit",
+    "license": "MIT",
+    "keywords": [
+        "mail",
+        "email",
+        "drafts",
+        "macOS",
+        "mcp"
+    ],
+    "userConfig": {
+        "agent_key": {
+            "type": "string",
+            "title": "Agent key",
+            "description": "Made in Butter: Settings, Agents, Add Agent. Starts with bagent_",
+            "sensitive": true,
+            "required": true
+        }
+    },
+    "privacyPolicyUrl": "https://frontierstack.app/butter/privacy.html",
+    "mcpServers": {
+        "butter": {
+            "command": "/Applications/Butter.app/Contents/Helpers/butter",
+            "args": [
+                "mcp"
+            ],
+            "env": {
+                "BUTTER_AGENT_KEY": "${user_config.agent_key}"
+            }
+        }
+    }
+}

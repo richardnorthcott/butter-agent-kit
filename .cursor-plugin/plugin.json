@@ -1,0 +1,20 @@
+{
+    "name": "butter",
+    "version": "1.0.0",
+    "description": "Let agents find and read the mail in Butter, the Mac mail app, and write drafts for you to check. Agents never send: you approve each message. Butter is made by Enfour, Inc. — https://frontierstack.app/butter/",
+    "author": {
+        "name": "Enfour, Inc."
+    },
+    "homepage": "https://frontierstack.app/butter/",
+    "repository": "https://github.com/richardnorthcott/butter-agent-kit",
+    "license": "MIT",
+    "keywords": [
+        "mail",
+        "email",
+        "drafts",
+        "macOS",
+        "mcp"
+    ],
+    "logo": "assets/icon-512.png",
+    "skills": "./skills/"
+}

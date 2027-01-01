@@ -1,0 +1,22 @@
+{
+    "name": "enfour-butter",
+    "owner": {
+        "name": "Enfour, Inc.",
+        "url": "https://frontierstack.app/butter/"
+    },
+    "description": "Butter's agent kit: skills and a connection for AI agents. Butter is made by Enfour, Inc. — https://frontierstack.app/butter/",
+    "plugins": [
+        {
+            "name": "butter",
+            "source": "./",
+            "description": "Let agents find and read the mail in Butter, the Mac mail app, and write drafts for you to check. Agents never send: you approve each message. Butter is made by Enfour, Inc. — https://frontierstack.app/butter/",
+            "version": "1.0.0",
+            "author": {
+                "name": "Enfour, Inc.",
+                "url": "https://frontierstack.app/butter/"
+            },
+            "homepage": "https://frontierstack.app/butter/",
+            "license": "MIT"
+        }
+    ]
+}
